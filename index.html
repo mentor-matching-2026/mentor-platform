@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MentorMatch — платформа для менторства нового поколения</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f0f2f5; color: #1a1a2e; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+.hero { text-align: center; padding: 80px 20px 60px; max-width: 700px; }
+.hero h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; background: linear-gradient(135deg, #1a1a2e, #2B579A); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero p { font-size: 18px; color: #555; margin-top: 16px; line-height: 1.6; }
+.badge { display: inline-block; background: #1a1a2e; color: #fff; font-size: 12px; padding: 4px 14px; border-radius: 20px; margin-bottom: 20px; letter-spacing: 1px; }
+.card { background: #fff; border-radius: 14px; padding: 32px; margin: 20px; box-shadow: 0 2px 12px rgba(0,0,0,.06); width: 640px; max-width: 90vw; }
+.card h3 { font-size: 18px; margin-bottom: 16px; color: #2B579A; }
+.endpoints { list-style: none; }
+.endpoints li { padding: 10px 0; border-bottom: 1px solid #eee; font-size: 14px; display: flex; align-items: center; gap: 12px; }
+.method { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; min-width: 44px; text-align: center; }
+.get { background: #e3f2fd; color: #1565c0; }
+.post { background: #e8f5e9; color: #2e7d32; }
+.put { background: #fff3e0; color: #e65100; }
+.meta { margin-top: 40px; text-align: center; color: #999; font-size: 13px; }
+.meta a { color: #2B579A; text-decoration: none; }
+.meta a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">MENTORMATCH v1.0</div>
+  <h1>Платформа для менторства нового поколения</h1>
+  <p>AI-мэтчинг, депозитная система гарантий и двухсторонняя система качества для поиска идеального ментора</p>
+</div>
+
+<div class="card">
+  <h3>API Endpoints</h3>
+  <ul class="endpoints">
+    <li><span class="method get">GET</span> /api/health — Проверка статуса сервера</li>
+    <li><span class="method post">POST</span> /api/auth/register — Регистрация</li>
+    <li><span class="method post">POST</span> /api/auth/login — Вход</li>
+    <li><span class="method get">GET</span> /api/auth/me — Текущий пользователь</li>
+    <li><span class="method get">GET</span> /api/mentors — Список менторов</li>
+    <li><span class="method get">GET</span> /api/matching/my-matches — AI-подбор</li>
+    <li><span class="method post">POST</span> /api/contracts/deposit — Создать депозит</li>
+    <li><span class="method get">GET</span> /api/contracts — Мои контракты</li>
+    <li><span class="method get">GET</span> /api/meetings — Мои встречи</li>
+    <li><span class="method put">PUT</span> /api/users/profile — Обновить профиль</li>
+  </ul>
+</div>
+
+<div class="meta">
+  MentorMatch Platform &middot; Powered by Node.js + Express + SQLite<br>
+  <a href="https://github.com/mentormatch">GitHub</a>
+</div>
+</body>
+</html>
